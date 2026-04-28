@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874680834990",
+    "project_id": "serenebloom-0101",
+    "storage_bucket": "serenebloom-0101.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874680834990:android:ec81c3ee00d349d811863f",
+        "android_client_info": {
+          "package_name": "com.example.serenebloom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpSTtceNPkDEwYoBA3DXexlwlz01dfHyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

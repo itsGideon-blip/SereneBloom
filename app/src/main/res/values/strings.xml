@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- APP -->
+    <string name="app_name">Serene Bloom</string>
+    <string name="toolbar_title">Serene Bloom</string>
+
+    <!-- CHAT -->
+    <string name="chat_title">Support Chat</string>
+    <string name="chat_timer">15:00</string>
+    <string name="chat_hint">Type a message...</string>
+    <string name="send_message">Send message</string>
+    <string name="close_chat">Close</string>
+    <string name="chat_title_default">Client Chat</string>
+    <string name="chat_preview_default">Tap to open chat</string>
+    <string name="request_time_default">Today, 10:45 AM</string>
+
+    <!-- BREATHING -->
+    <string name="breathing_title">Breathing suggestion</string>
+    <string name="breathing_hint">Try 4-4-6 breathing: inhale 4s, hold 4s, exhale 6s.</string>
+    <string name="send_breathing">Send to client</string>
+
+    <!-- QUICK REPLIES -->
+    <string name="reply_1">I\'m here with you</string>
+    <string name="reply_2">Can you describe how you feel?</string>
+    <string name="reply_3">Let\'s take 3 slow breaths</string>
+    <string name="reply_4">Are you safe right now?</string>
+
+    <!-- LOGIN -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Log in to your safe space</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_redirect">Don\'t have an account? Register</string>
+
+    <!-- REGISTER -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join your safe space</string>
+    <string name="name_hint">Full Name</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_as">Register As</string>
+    <string name="client">Client</string>
+    <string name="volunteer">Volunteer Counselor</string>
+    <string name="create_account">Create Account</string>
+    <string name="login_redirect">Already have an account? Login</string>
+
+    <!-- HOME -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="home_welcome">Welcome to Serene Bloom</string>
+    <string name="home_subtitle">A safe space for your mind</string>
+    <string name="tip_title">Today\'s gentle tip</string>
+    <string name="tip_message">Tiny steps count. Take one slow breath in and out.</string>
+    <string name="mood_prompt">How are you feeling today?</string>
+    <string name="mood_calm">Calm</string>
+    <string name="mood_okay">Okay</string>
+    <string name="mood_stressed">Stressed</string>
+    <string name="mood_anxious">Anxious</string>
+    <string name="watch_reset">Watch &amp; Reset</string>
+
+    <!-- VIDEOS -->
+    <string name="video_1_title">2-5 Minute Breathing Reset</string>
+    <string name="video_2_title">Calm Anxiety - Guided Reset</string>
+    <string name="tap_to_open">Tap to open video</string>
+
+    <!-- REQUESTS -->
+    <string name="create_request_title">Create Request</string>
+    <string name="create_request_subtitle">Tell us what you need</string>
+    <string name="help_title">Request Help</string>
+    <string name="help_subtitle">You\'re not alone - tell us what you need.</string>
+    <string name="request_title_hint">Request title</string>
+    <string name="request_description_hint">Describe your request in detail</string>
+    <string name="submit_request">Submit Request</string>
+    <string name="request_title_default">Mental Health Support</string>
+    <string name="request_description_default">Request description</string>
+    <string name="request_desc_default">I feel overwhelmed and need someone to talk to.</string>
+    <string name="status_pending">PENDING</string>
+    <string name="open_chat">Open Chat</string>
+    <string name="view">View</string>
+    <string name="accept_chat">Accept &amp; Start Chat</string>
+
+    <!-- MY REQUESTS -->
+    <string name="my_requests_title">My Requests</string>
+    <string name="my_requests_subtitle">Track your submitted requests</string>
+    <string name="my_requests_empty">You haven\'t submitted any requests yet</string>
+
+    <!-- ACTIVE CHATS -->
+    <string name="active_chats_title">Active Chats</string>
+    <string name="active_chats_subtitle">Continue conversations with your assigned clients</string>
+
+    <!-- IMPACT -->
+    <string name="impact_title">Impact</string>
+    <string name="impact_accepted">Accepted: 0</string>
+    <string name="impact_closed">Closed: 0</string>
+    <string name="impact_quote">Your impact message</string>
+
+    <!-- PROFILE -->
+    <string name="profile_name">User Name</string>
+    <string name="profile_email">user@email.com</string>
+    <string name="profile_status">Status: Active</string>
+    <string name="logout">Logout</string>
+
+    <!-- VOLUNTEER -->
+    <string name="vol_profile_title">Volunteer Profile</string>
+    <string name="open_requests_title">Open Requests</string>
+    <string name="open_requests_subtitle">Support clients who are waiting for help</string>
+    <string name="vol_name_default">Volunteer Name</string>
+    <string name="vol_bio_default">Short bio</string>
+    <string name="vol_meta_default">Anxiety • English • Rating: 4.8</string>
+
+</resources>
